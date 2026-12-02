@@ -2,11 +2,9 @@
 	"name": "speech-recorder",
 	"displayName": "Anosic Speech Recorder",
 	"description": "Records your voice, transcribes it with a local AI model, and copies the text to your clipboard.",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"publisher": "anosic",
-	"author": {
-		"name": "Anosic Systems"
-	},
+	"author": "Anosic Systems",
 	"license": "MIT",
 	"icon": "media/icon.png",
 	"repository": {
@@ -39,12 +37,22 @@
 	],
 	"main": "./out/extension.js",
 	"contributes": {
+		"viewsContainers": {
+			"activitybar": [
+				{
+					"id": "anosicSpeech",
+					"title": "Anosic Speech Recorder",
+					"icon": "media/icon-monochrome.svg"
+				}
+			]
+		},
 		"views": {
-			"explorer": [
+			"anosicSpeech": [
 				{
 					"type": "webview",
 					"id": "anosicSpeech.recorderView",
-					"name": "Anosic Speech Recorder"
+					"name": "Anosic Speech Recorder",
+					"icon": "media/icon-monochrome.svg"
 				}
 			]
 		},

@@ -3,9 +3,12 @@
 Notable changes to Anosic Speech Recorder. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and versions follow [Semantic Versioning](https://semver.org/).
 
-## [0.1.1] - 2026-11-18
+## [0.1.2] - 2026-12-02
 
-### Added
+- Icon for the activity bar.
+- Minor edits to the package metadata.
+
+## [0.1.1] - 2026-11-18
 
 - System resource health indicator on the status bar item: polls CPU load, available memory, and (on Linux) swap
   thrashing rate every 5 seconds, tinting the status bar background amber (`degraded`) or red (`severe`) with resource
@@ -14,8 +17,6 @@ and versions follow [Semantic Versioning](https://semver.org/).
 ## [0.1.0] - 2026-11-09
 
 First public release.
-
-### Added
 
 - Dictation: record from the microphone with **Ctrl+Alt+R** (Cmd+Alt+R on macOS) or the status bar microphone, and get
   a Whisper transcript when you stop. Keyboard focus stays where it was.
